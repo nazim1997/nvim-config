@@ -23,7 +23,12 @@ return {
     skip_confirm_for_simple_edits = true,
     watch_for_changes = true,
 
+    view_options = {
+      show_hidden = true,
+    },
+
     keymaps = {
+      ['i'] = { 'actions.select', mode = 'n' },
       ['gd'] = {
         desc = 'Toggle file detail view',
         callback = function()

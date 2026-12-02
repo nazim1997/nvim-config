@@ -37,6 +37,9 @@ return {
 
       local move = require('mini.move')
       move.setup({})
+
+      -- Show open buffers in a tabline at the top
+      require('mini.tabline').setup({ show_icons = vim.g.have_nerd_font })
     end,
   },
 }

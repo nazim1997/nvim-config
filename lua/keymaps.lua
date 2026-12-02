@@ -71,6 +71,10 @@ map('n', '<C-s>', ':update<CR>', { noremap = true, desc = 'Save' })
 -- File Navigation
 -- map('n', '<S-Tab>', ':e #<CR>', { noremap = true, desc = 'Switch to last buffer' })
 
+-- Buffer navigation
+map('n', '<Tab>', '<CMD>bnext<CR>', { desc = 'Next buffer' })
+map('n', '<S-Tab>', '<CMD>bprevious<CR>', { desc = 'Previous buffer' })
+
 -- Misc
 map({ 'n', 'v' }, '<C-N>', ':norm ', { noremap = true, desc = ':norm ' })
 
